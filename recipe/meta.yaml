@@ -1,4 +1,4 @@
-{% set version = "0.25.23" %}
+{% set version = "0.25.24" %}
 {% set build_number = 0 %}
 {% set isce3_proc_type = "cuda" if cuda_compiler_version != "None" else "cpu" %}
 {% set cuda_major = environ.get("cuda_compiler_version", "11.8").split(".")[0] %}
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://github.com/isce-framework/isce3/archive/v{{ version }}.tar.gz
-  sha256: 4b8e68222a11418fd4eec4221b94ac1bf175528fa035f82007eb5bf2c4596292
+  sha256: 52d118ba432b23d6b0a0db1569d1713a0dbf1626213088ff9d8c1eab447c9c8e
   patches:
     - lut2d-include.patch
     - extended-lambda.patch
